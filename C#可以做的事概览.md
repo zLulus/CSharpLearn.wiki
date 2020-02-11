@@ -1,6 +1,6 @@
 我们先不说C#可以做什么，我们先想想，哪里可以知道C#可以做什么，我觉得我马上可以想到的是
 1.Visual Studio Installer    
-2.Visual Studio新建项目     
+2.Visual Studio新建项目（这个根据Visual Studio安装内容的多少，会有欠缺）     
 3.微软官方文档，比如[Microsoft Docs](https://docs.microsoft.com/zh-cn/?WT.mc_id=DT-MVP-5003010)     
 4.搜索关键词：C#、C# 移动端、C# 桌面端、C# 游戏（后面的关键词验证C#是否支持的可能性）            
 
